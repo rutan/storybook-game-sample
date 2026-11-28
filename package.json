@@ -1,0 +1,44 @@
+{
+  "name": "@rutan/storybook-game-sample",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "pnpm run gen && vite",
+    "build": "pnpm run gen && vite build",
+    "storybook": "pnpm run gen && storybook dev -p 6006",
+    "build-storybook": "pnpm run gen && storybook build",
+    "lint": "run-s lint:* type-check",
+    "lint:oxfmt": "oxfmt --check .",
+    "lint:oxlint": "oxlint .",
+    "format": "oxfmt --write .",
+    "type-check": "tsc --noEmit",
+    "gen": "run-s gen:*",
+    "gen:packs": "node ./scripts/generatePacks.ts",
+    "gen:assets": "node ./scripts/generateAssets.ts",
+    "watch:assets": "node ./scripts/generateAssets.ts --watch"
+  },
+  "dependencies": {
+    "@fontsource/m-plus-rounded-1c": "^5.3.0",
+    "@rutan/frame-tween": "^0.8.0",
+    "@rutan/mini-random": "0.3.1",
+    "pixi.js": "8.23.0"
+  },
+  "devDependencies": {
+    "@storybook/html": "10.6.7",
+    "@storybook/html-vite": "10.6.7",
+    "@storybook/icons": "^2.2.0",
+    "@types/node": "^24.19.2",
+    "@types/react": "^19.3.0",
+    "free-tex-packer-core": "0.3.9",
+    "npm-run-all2": "^9.0.4",
+    "oxfmt": "^0.79.0",
+    "oxlint": "^1.94.0",
+    "oxlint-tsgolint": "^7.0.2007",
+    "react": "19.3.1",
+    "sharp": "0.35.5",
+    "storybook": "10.6.7",
+    "typescript": "7.0.2",
+    "vite": "8.3.8"
+  },
+  "packageManager": "pnpm@12.21.0"
+}

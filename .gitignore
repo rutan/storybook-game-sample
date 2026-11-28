@@ -1,0 +1,15 @@
+.DS_Store
+Thumbs.db
+
+node_modules
+tmp
+*.log
+*.tmp
+*.swp
+
+*.gen.ts
+
+/_dist
+/src/assets/img/packs
+/src/assets/packs
+/storybook-static

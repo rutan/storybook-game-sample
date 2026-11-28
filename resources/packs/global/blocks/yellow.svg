@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 60 60">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffe98a"/>
+      <stop offset="1" stop-color="#f5c932"/>
+    </linearGradient>
+  </defs>
+  <!-- 厚み -->
+  <rect x="2.5" y="6" width="55" height="51.5" rx="12" fill="#a8800c" stroke="#1c1c45" stroke-width="3"/>
+  <!-- 表面 -->
+  <rect x="2.5" y="2.5" width="55" height="50" rx="12" fill="url(#g)" stroke="#1c1c45" stroke-width="3"/>
+  <!-- つや -->
+  <rect x="9" y="6.5" width="42" height="12" rx="6" fill="#ffffff" opacity="0.4"/>
+  <!-- 記号の影と記号 -->
+  <g transform="translate(0 2.5)" opacity="0.55"><path fill="#a8800c" d="M30 11 L34.7 22.6 L47 23.4 L37.5 31.3 L40.6 43.4 L30 36.6 L19.4 43.4 L22.5 31.3 L13 23.4 L25.3 22.6 Z" stroke-linejoin="round"/></g>
+  <path fill="#ffffff" d="M30 11 L34.7 22.6 L47 23.4 L37.5 31.3 L40.6 43.4 L30 36.6 L19.4 43.4 L22.5 31.3 L13 23.4 L25.3 22.6 Z" stroke-linejoin="round"/>
+</svg>
