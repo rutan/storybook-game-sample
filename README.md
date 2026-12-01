@@ -1,7 +1,7 @@
 # @rutan/storybook-game-sample
 
-> Canvas で動かすブラウザゲームの開発でも Storybook は便利
-> TODO: 記事公開後にここにURLを掲載します
+> Canvas で動かすブラウザゲームの開発でも Storybook は便利<br />
+> https://qiita.com/rutan/items/e57a0b098bdd1944d34f
 
 ## Storybookを見る
 
